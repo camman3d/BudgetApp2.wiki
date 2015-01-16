@@ -1,3 +1,3 @@
 Welcome to the BudgetApp2 wiki!
 
-[WireFrames]
+[[Wireframes|wireframes]]
