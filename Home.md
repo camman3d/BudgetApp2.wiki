@@ -1,3 +1,3 @@
 Welcome to the BudgetApp2 wiki!
 
-[[Wireframes|wireframes]]
+[[Wireframes|http://invis.io/25225JWXC]]
